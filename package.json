@@ -1,0 +1,14 @@
+{
+  "name": "simple-code-challenge",
+  "version": "1.0.0",
+  "description": "A super simple node.js coding challenge for applicants",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Sascha Groß",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
